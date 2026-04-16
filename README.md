@@ -104,6 +104,7 @@ An AI Agent is an autonomous system powered by large language models that can pe
 * **"Self-Evolving Multi-Agent Framework for Efficient Decision Making in Real-Time Strategy Scenarios"** [[paper](https://arxiv.org/abs/2603.23875)]
 * **"Experiential Reflective Learning for Self-Improving LLM Agents"** [[paper](https://arxiv.org/abs/2603.24639)]
 * **"ASI-Evolve: AI Accelerates AI"** [[paper](https://arxiv.org/abs/2603.29640)]
+* [Apr 2026] **"CORAL: Towards Autonomous Multi-Agent Evolution for Open-Ended Discovery"** [[paper](https://arxiv.org/abs/2604.01658)] [[code](https://github.com/Human-Agent-Society/CORAL)]
 
 
 ## Feb/28 Highlights
